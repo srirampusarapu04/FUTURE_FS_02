@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple CRM - Lead Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Customer Relationship Management (CRM)</h1>
+
+    <!-- Lead Form -->
+    <h2>Add New Client Lead</h2>
+
+    <form id="leadForm">
+        <label for="name">Client Name</label>
+        <input type="text" id="name" placeholder="Enter client name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter email address" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+        <label for="source">Lead Source</label>
+        <select id="source">
+            <option value="Website Contact Form">Website Contact Form</option>
+            <option value="Social Media">Social Media</option>
+            <option value="Referral">Referral</option>
+            <option value="Email Campaign">Email Campaign</option>
+        </select>
+
+        <label for="message">Client Message</label>
+        <textarea id="message" rows="5"
+            placeholder="Enter client inquiry"></textarea>
+
+        <label for="status">Lead Status</label>
+        <select id="status">
+            <option value="New">New</option>
+            <option value="Contacted">Contacted</option>
+            <option value="Qualified">Qualified</option>
+            <option value="Closed">Closed</option>
+        </select>
+
+        <button type="submit">Save Lead</button>
+        <button type="reset">Clear Form</button>
+    </form>
+
+    <hr>
+
+    <!-- Leads Table -->
+    <h2>Client Leads</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Client Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Lead Source</th>
+                <th>Message</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="leadTableBody">
+            <!-- Leads will be added here dynamically -->
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

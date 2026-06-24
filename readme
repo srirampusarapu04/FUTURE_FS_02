@@ -1,0 +1,170 @@
+# Customer Relationship Management (CRM) System
+
+## 📌 Project Overview
+
+The Customer Relationship Management (CRM) System is a web-based application developed to manage client leads generated through website contact forms. This system allows businesses to store, track, and manage customer information efficiently.
+
+The application is built using **HTML, CSS, JavaScript, Node.js, Express.js, and MySQL**.
+
+---
+
+## 🚀 Features
+
+* Add new client leads.
+* Store lead information in MySQL database.
+* View all saved leads.
+* Responsive and user-friendly interface.
+* Backend API built with Express.js.
+* MySQL database integration.
+* RESTful API architecture.
+
+---
+
+## 🛠️ Technologies Used
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MySQL
+
+### Tools
+
+* Visual Studio Code
+* MySQL Command Line Client
+* Postman (Optional)
+
+---
+
+## 📂 Project Structure
+
+```bash
+crm-project/
+│
+├── index.html
+├── style.css
+├── script.js
+├── server.js
+├── package.json
+├── package-lock.json
+├── .env
+├── node_modules/
+└── README.md
+```
+
+---
+
+## ⚙️ Installation and Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone <repository-url>
+```
+
+### Step 2: Navigate to Project Folder
+
+```bash
+cd crm-project
+```
+
+### Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 4: Create `.env` File
+
+Add the following configuration:
+
+```env
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_password
+DB_NAME=crm_db
+PORT=5000
+```
+
+### Step 5: Create Database
+
+Open MySQL and execute:
+
+```sql
+CREATE DATABASE crm_db;
+
+USE crm_db;
+
+CREATE TABLE leads (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    phone VARCHAR(20),
+    source VARCHAR(100),
+    message TEXT,
+    status VARCHAR(50),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
+
+### Step 6: Start the Server
+
+```bash
+node server.js
+```
+
+Server runs at:
+
+```bash
+http://localhost:5000
+```
+
+---
+
+## 📡 API Endpoints
+
+### Create Lead
+
+```http
+POST /api/leads
+```
+
+### Get All Leads
+
+```http
+GET /api/leads
+```
+
+---
+
+## 🎯 Future Enhancements
+
+* User Authentication
+* Edit and Delete Leads
+* Lead Status Tracking
+* Search and Filter Functionality
+* Dashboard Analytics
+* Email Notifications
+
+---
+
+## 👨‍💻 Author
+
+**Pusarapu Sriram**
+
+Aspiring Full Stack Developer | AIML Student
+
+---
+
+## 📜 License
+
+This project is developed for educational and internship purposes.
